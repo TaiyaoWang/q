@@ -2,7 +2,7 @@
 
 [link to linkedin!](https://www.linkedin.com/in/taiyaowang/)
 
-[link to google scholar!](https://scholar.google.com/citations?user=P06DrwMAAAAJ)
+[link to google scholar!](https://scholar.google.com/citations?user=X0OQVSoAAAAJ)
 
 [link to quora!](https://www.quora.com/profile/Taiyao-Wang)
 
